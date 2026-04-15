@@ -1,0 +1,19 @@
+Name: Rahul Thorat
+
+Skills:
+Python, Machine Learning, Deep Learning, NLP, SQL
+
+Tools:
+NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch, Matplotlib, Seaborn
+
+Experience:
+- 2 years experience as Data Science Intern
+- Built ML models for prediction tasks
+- Worked on NLP-based chatbot system
+
+Projects:
+- Customer churn prediction system
+- Resume screening system using AI
+
+Education:
+B.Tech in Computer Science

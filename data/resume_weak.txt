@@ -1,0 +1,17 @@
+Name: Amit Kumar
+
+Skills:
+Basic Python, MS Excel
+
+Tools:
+Excel
+
+Experience:
+- No industry experience
+- Academic projects only
+
+Projects:
+- Basic calculator in Python
+
+Education:
+B.Com

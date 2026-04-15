@@ -1,0 +1,14 @@
+Role: Data Scientist
+
+Requirements:
+- Strong knowledge of Python, Machine Learning, and Statistics
+- Experience with libraries: NumPy, Pandas, Scikit-learn
+- Experience with Deep Learning frameworks (TensorFlow or PyTorch)
+- Knowledge of SQL and data handling
+- Experience with data visualization tools (Matplotlib, Seaborn)
+- Understanding of data preprocessing and feature engineering
+- Experience with real-world projects or internships
+
+Preferred:
+- Knowledge of NLP or Computer Vision
+- Experience with cloud platforms (AWS/GCP)

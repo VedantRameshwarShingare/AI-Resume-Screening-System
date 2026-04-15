@@ -1,0 +1,17 @@
+Name: Priya Verma
+
+Skills:
+Python, Machine Learning, SQL
+
+Tools:
+Pandas, Scikit-learn, Matplotlib
+
+Experience:
+- Completed 1 internship in data analysis
+- Worked on small ML projects
+
+Projects:
+- Sales prediction using regression
+
+Education:
+B.Sc in Computer Science
